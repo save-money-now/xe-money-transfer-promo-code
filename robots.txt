@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://save-money-now.github.io/xe-money-transfer-promo-code/sitemap.xml
